@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechRelief QC | Local Experience Hub</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    
+    <style>
+        .bg-forest-green { 
+			background-color: #2E7D32; 
+		}
+        .bg-tech-blue { 
+			background-color: #1976D2; 
+		}
+        .text-forest-green { 
+			color: #2E7D32; 
+		}
+        .text-tech-blue { 
+			color: #1976D2; 
+		}
+        .nav-link { 
+			color: rgba(255,255,255,0.9); 
+			font-weight: 500; 
+			transition: 0.3s; 
+		}
+        .nav-link:hover { 
+			color: #FFA000; 
+		}
+        .btn-amber { 
+            background-color: #FFA000; 
+            color: #fff; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            border: none;
+            transition: 0.3s;
+        }
+        .btn-amber:hover { 
+            background-color: #e69000; 
+            color: #fff; 
+        }
+        .btn-outline-amber { 
+            border: 2px solid #FFA000; 
+            color: #d88700; 
+            font-weight: bold; 
+            text-transform: uppercase;
+            transition: 0.3s; 
+        }
+        .btn-outline-amber:hover { 
+            background-color: #FFA000; 
+            color: #fff; 
+        }
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+            filter: brightness(0.4);
+        }
+        .carousel-caption {
+            bottom: 30%;
+        }
+
+        .step-card {
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            border-radius: 15px;
+        }
+        .step-card:hover {
+            transform: translateY(-10px);
+            border-color: #2E7D32; 
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg bg-tech-blue sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-4" href="index.html">TechRelief QC</a>
+            <button class="navbar-toggler border-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="donate.html">Donate</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="volunteer.html">Volunteer</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="resources.html">Resources</a></li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0"><a class="btn btn-amber px-4 py-2" href="contact.html">Donate Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="image1.jpg" class="d-block w-100" alt="TechRelief QC Initiative">
+                    <div class="carousel-caption">
+                        <h1 class="display-4 fw-bold">Welcome to TechRelief QC</h1>
+                        <p class="lead">Bridging the digital divide for underprivileged students in Quezon City.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="image2.jpg" class="d-block w-100" alt="Donate Unused Hardware">
+                    <div class="carousel-caption">
+                        <h1 class="display-4 fw-bold">Donate Your Tech</h1>
+                        <p class="lead">Maximize the lifespan of your unused electronics by donating them to a good cause.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="image3.jpg" class="d-block w-100" alt="Volunteer with IT Students">
+                    <div class="carousel-caption">
+                        <h1 class="display-4 fw-bold">Join Our Volunteer Hub</h1>
+                        <p class="lead">IT students and enthusiasts repair and upgrade equipment for local schools.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <section class="container py-5 mt-3 text-center">
+            <h2 class="fw-bold mb-3 text-forest-green">TechRelief QC: Your Local Experience Hub</h2>
+            <p class="lead text-muted mx-auto" style="max-width: 850px;">
+                Welcome to TechRelief QC, a community-driven digital donation and volunteer coordination platform. We serve as a local experience hub connecting generous Quezon City residents with passionate IT student volunteers. Below is an overview of our featured services designed to maximize the lifespan of electronics through sustainable IT practices and provide essential learning tools to students.
+            </p>
+        </section>
+
+        <section class="container pb-5 mb-4">
+            <div class="row g-4 justify-content-center text-center">
+                <div class="col-md-4 d-flex">
+                    <div class="card w-100 p-4 shadow-sm step-card border border-secondary-subtle d-flex flex-column">
+                        <i class="bi bi-box2-heart display-4 mb-3 text-tech-blue"></i>
+                        <h5 class="text-uppercase mb-2 text-tech-blue" style="letter-spacing: 2px;">Service 1</h5>
+                        <h3 class="text-forest-green fw-bold mb-3">DONATE</h3>
+                        <p class="text-muted mb-4">Bridge the digital divide by securely dropping off unused computer hardware and laptops at our local hubs.</p>
+                        <a href="donate.html" class="btn btn-outline-amber mt-auto">How to Donate</a>
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex">
+                    <div class="card w-100 p-4 shadow-sm step-card border border-secondary-subtle d-flex flex-column">
+                        <i class="bi bi-tools display-4 mb-3 text-tech-blue"></i>
+                        <h5 class="text-uppercase mb-2 text-tech-blue" style="letter-spacing: 2px;">Service 2</h5>
+                        <h3 class="text-forest-green fw-bold mb-3">REFURBISH</h3>
+                        <p class="text-muted mb-4">Our dedicated IT student volunteers wipe data, repair, and upgrade the tech to ensure it is fully ready for learning.</p>
+                        <a href="volunteer.html" class="btn btn-outline-amber mt-auto">Volunteer Now</a>
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex">
+                    <div class="card w-100 p-4 shadow-sm step-card border border-secondary-subtle d-flex flex-column">
+                        <i class="bi bi-truck display-4 mb-3 text-tech-blue"></i>
+                        <h5 class="text-uppercase mb-2 text-tech-blue" style="letter-spacing: 2px;">Service 3</h5>
+                        <h3 class="text-forest-green fw-bold mb-3">DELIVER</h3>
+                        <p class="text-muted mb-4">Coordinating the distribution of essential, refurbished learning tools directly to public school students in need.</p>
+                        <a href="about.html" class="btn btn-outline-amber mt-auto">Our Impact</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-tech-blue text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="border-bottom d-inline-block pb-1 mb-4" style="border-color: #FFA000 !important;">Contact Us</h4>
+                    <p class="mb-2"><strong>Email:</strong> info@techreliefqc.ph</p>
+                    <p class="mb-2"><strong>Phone:</strong> (02) 8XXX-XXXX</p>
+                    <p>Currently serving residents in the Quezon City area.</p>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="border-bottom d-inline-block pb-1 mb-4" style="border-color: #FFA000 !important;">Our Location</h4>
+                    <div class="rounded overflow-hidden mb-3 border border-secondary bg-dark d-flex align-items-center justify-content-center shadow-sm" style="height: 180px;">
+                        <img src="new-map.jpg" alt="Map showing 21 Masaya St, Quezon City" class="w-100 h-100" style="object-fit: cover;">
+                    </div>
+                    <p class="mb-0 lh-base">21 Masaya St., St Freedom Park II, Quezon City</p>
+                </div>
+
+                <div class="col-lg-4 col-md-12">
+                    <h4 class="border-bottom d-inline-block pb-1 mb-4" style="border-color: #FFA000 !important;">Site Map</h4>
+                    <ul class="list-unstyled lh-lg row">
+                        <div class="col-6">
+                            <li><a href="index.html" class="text-white text-decoration-none opacity-75">Home</a></li>
+                            <li><a href="about.html" class="text-white text-decoration-none opacity-75">About Us</a></li>
+                            <li><a href="donate.html" class="text-white text-decoration-none opacity-75">Donate</a></li>
+                        </div>
+                        <div class="col-6">
+                            <li><a href="volunteer.html" class="text-white text-decoration-none opacity-75">Volunteer</a></li>
+                            <li><a href="resources.html" class="text-white text-decoration-none opacity-75">Resources</a></li>
+                            <li><a href="contact.html" class="text-white text-decoration-none opacity-75">Contact Us</a></li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row pt-4 border-top border-light align-items-center opacity-75">
+                <div class="col-md-8 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-1"><strong>Developer:</strong> Chrysher Gaylord B. Baldovino</p>
+                    <p class="mb-0"><strong>Course & Section:</strong> BM14 &nbsp;|&nbsp; <strong>School Year:</strong> 2025-2026</p>
+                </div>
+                <div class="col-md-4 text-center text-md-end small">
+                    <p class="mb-0">&copy; 2026 TechRelief QC.</p>
+                    <p class="mb-0">School project created for learning purposes.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
